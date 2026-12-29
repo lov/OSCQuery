@@ -7,7 +7,6 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		304026671D5CFD3E00CC65D8 /* GCDAsyncSocket.m in Sources */ = {isa = PBXBuildFile; fileRef = 304026661D5CFD3E00CC65D8 /* GCDAsyncSocket.m */; };
 		304F20691B27FC8D00995372 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 304F20681B27FC8D00995372 /* AppDelegate.m */; };
 		304F206B1B27FC8D00995372 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 304F206A1B27FC8D00995372 /* main.m */; };
 		304F206D1B27FC8D00995372 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 304F206C1B27FC8D00995372 /* Images.xcassets */; };
@@ -24,7 +23,8 @@
 		30A000072E1D230100000001 /* IMTOSCQueryClient.h in Headers */ = {isa = PBXBuildFile; fileRef = 304F20911B28196D00995372 /* IMTOSCQueryClient.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		30A000082E1D230100000001 /* IMTOSCQueryClientDelegate.h in Headers */ = {isa = PBXBuildFile; fileRef = 302100E91B2AA5D500514093 /* IMTOSCQueryClientDelegate.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		30A000092E1D230100000001 /* IMTOSCQueryHTMLContentProvider.h in Headers */ = {isa = PBXBuildFile; fileRef = 3015BF282E0D7E05007E397C /* IMTOSCQueryHTMLContentProvider.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		30A0000A2E1D230100000001 /* GCDAsyncSocket.h in Headers */ = {isa = PBXBuildFile; fileRef = 304026651D5CFD3E00CC65D8 /* GCDAsyncSocket.h */; settings = {ATTRIBUTES = (Private, ); }; };
+		30A000172E1D230100000001 /* CocoaAsyncSocket.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 30A000192E1D230100000001 /* CocoaAsyncSocket.framework */; };
+		30A000182E1D230100000001 /* CocoaAsyncSocket.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 30A000192E1D230100000001 /* CocoaAsyncSocket.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -34,6 +34,20 @@
 			proxyType = 1;
 			remoteGlobalIDString = 30A000112E1D230100000001;
 			remoteInfo = OSCQuery;
+		};
+		30A0001A2E1D230100000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 30A0001B2E1D230100000001 /* CocoaAsyncSocket.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = 9FC41F131B9D965000578BEB;
+			remoteInfo = "Mac CocoaAsyncSocket";
+		};
+		30A0001C2E1D230100000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 30A0001B2E1D230100000001 /* CocoaAsyncSocket.xcodeproj */;
+			proxyType = 1;
+			remoteGlobalIDString = 9FC41F121B9D965000578BEB;
+			remoteInfo = "Mac CocoaAsyncSocket";
 		};
 /* End PBXContainerItemProxy section */
 
@@ -45,6 +59,7 @@
 			dstSubfolderSpec = 10;
 			files = (
 				30A000022E1D230100000001 /* OSCQuery.framework in Embed Frameworks */,
+				30A000182E1D230100000001 /* CocoaAsyncSocket.framework in Embed Frameworks */,
 			);
 			name = "Embed Frameworks";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -54,8 +69,6 @@
 /* Begin PBXFileReference section */
 		3015BF282E0D7E05007E397C /* IMTOSCQueryHTMLContentProvider.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = IMTOSCQueryHTMLContentProvider.h; sourceTree = "<group>"; };
 		302100E91B2AA5D500514093 /* IMTOSCQueryClientDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = IMTOSCQueryClientDelegate.h; sourceTree = "<group>"; };
-		304026651D5CFD3E00CC65D8 /* GCDAsyncSocket.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = GCDAsyncSocket.h; path = Vendor/CocoaAsyncSocket/GCDAsyncSocket.h; sourceTree = "<group>"; };
-		304026661D5CFD3E00CC65D8 /* GCDAsyncSocket.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = GCDAsyncSocket.m; path = Vendor/CocoaAsyncSocket/GCDAsyncSocket.m; sourceTree = "<group>"; };
 		304F20621B27FC8D00995372 /* OSCQueryTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OSCQueryTest.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		304F20661B27FC8D00995372 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		304F20671B27FC8D00995372 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; lineEnding = 0; path = AppDelegate.h; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.objcpp; };
@@ -72,6 +85,7 @@
 		304F20961B295DD800995372 /* IMTOSCQueryHTTPHeader.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = IMTOSCQueryHTTPHeader.m; sourceTree = "<group>"; };
 		30A0000B2E1D230100000001 /* OSCQuery.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OSCQuery.h; sourceTree = "<group>"; };
 		30A0000C2E1D230100000001 /* OSCQuery.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = OSCQuery.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		30A0001B2E1D230100000001 /* CocoaAsyncSocket.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = CocoaAsyncSocket.xcodeproj; path = Dependencies/CocoaAsyncSocket/CocoaAsyncSocket.xcodeproj; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -87,6 +101,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				30A000172E1D230100000001 /* CocoaAsyncSocket.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -97,6 +112,7 @@
 			isa = PBXGroup;
 			children = (
 				304F20641B27FC8D00995372 /* OSCQueryTest */,
+				30A0001B2E1D230100000001 /* CocoaAsyncSocket.xcodeproj */,
 				304F20631B27FC8D00995372 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -123,7 +139,6 @@
 				304F20921B28196D00995372 /* IMTOSCQueryClient.m */,
 				302100E91B2AA5D500514093 /* IMTOSCQueryClientDelegate.h */,
 				3015BF282E0D7E05007E397C /* IMTOSCQueryHTMLContentProvider.h */,
-				304F208B1B28037400995372 /* External code */,
 				304F20671B27FC8D00995372 /* AppDelegate.h */,
 				304F20681B27FC8D00995372 /* AppDelegate.m */,
 				304F206C1B27FC8D00995372 /* Images.xcassets */,
@@ -142,13 +157,12 @@
 			name = "Supporting Files";
 			sourceTree = "<group>";
 		};
-		304F208B1B28037400995372 /* External code */ = {
+		30A0001D2E1D230100000001 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				304026651D5CFD3E00CC65D8 /* GCDAsyncSocket.h */,
-				304026661D5CFD3E00CC65D8 /* GCDAsyncSocket.m */,
+				30A000192E1D230100000001 /* CocoaAsyncSocket.framework */,
 			);
-			name = "External code";
+			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -184,6 +198,7 @@
 			buildRules = (
 			);
 			dependencies = (
+				30A0001E2E1D230100000001 /* PBXTargetDependency */,
 			);
 			name = OSCQuery;
 			productName = OSCQuery;
@@ -221,6 +236,12 @@
 			mainGroup = 304F20591B27FC8D00995372;
 			productRefGroup = 304F20631B27FC8D00995372 /* Products */;
 			projectDirPath = "";
+			projectReferences = (
+				{
+					ProductGroup = 30A0001D2E1D230100000001 /* Products */;
+					ProjectRef = 30A0001B2E1D230100000001 /* CocoaAsyncSocket.xcodeproj */;
+				},
+			);
 			projectRoot = "";
 			targets = (
 				304F20611B27FC8D00995372 /* OSCQueryTest */,
@@ -228,6 +249,16 @@
 			);
 		};
 /* End PBXProject section */
+
+/* Begin PBXReferenceProxy section */
+		30A000192E1D230100000001 /* CocoaAsyncSocket.framework */ = {
+			isa = PBXReferenceProxy;
+			fileType = wrapper.framework;
+			path = CocoaAsyncSocket.framework;
+			remoteRef = 30A0001A2E1D230100000001 /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+/* End PBXReferenceProxy section */
 
 /* Begin PBXResourcesBuildPhase section */
 		304F20601B27FC8D00995372 /* Resources */ = {
@@ -253,7 +284,6 @@
 				30A000072E1D230100000001 /* IMTOSCQueryClient.h in Headers */,
 				30A000082E1D230100000001 /* IMTOSCQueryClientDelegate.h in Headers */,
 				30A000092E1D230100000001 /* IMTOSCQueryHTMLContentProvider.h in Headers */,
-				30A0000A2E1D230100000001 /* GCDAsyncSocket.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -276,7 +306,6 @@
 				304F20971B295DD800995372 /* IMTOSCQueryHTTPHeader.m in Sources */,
 				304F20901B28061400995372 /* IMTOSCQueryServer.m in Sources */,
 				304F20931B28196D00995372 /* IMTOSCQueryClient.m in Sources */,
-				304026671D5CFD3E00CC65D8 /* GCDAsyncSocket.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -287,6 +316,11 @@
 			isa = PBXTargetDependency;
 			target = 30A000112E1D230100000001 /* OSCQuery */;
 			targetProxy = 30A000132E1D230100000001 /* PBXContainerItemProxy */;
+		};
+		30A0001E2E1D230100000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Mac CocoaAsyncSocket";
+			targetProxy = 30A0001C2E1D230100000001 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 

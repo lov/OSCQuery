@@ -8,7 +8,8 @@
 
 #import "IMTOSCQueryClient.h"
 #import "IMTOSCQueryDefinitions.h"
-#import "GCDAsyncSocket.h"
+
+@import CocoaAsyncSocket.GCDAsyncSocket;
 
 @interface IMTOSCQueryClient () <GCDAsyncSocketDelegate> {
 
