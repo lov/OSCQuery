@@ -9,7 +9,8 @@
 #import "IMTOSCQueryServer.h"
 #import "IMTOSCQueryDefinitions.h"
 #import "IMTOSCQueryHTTPHeader.h"
-#import "GCDAsyncSocket.h"
+
+@import CocoaAsyncSocket.GCDAsyncSocket;
 
 @interface IMTOSCQueryServer() <GCDAsyncSocketDelegate> {
     NSUInteger _tries;

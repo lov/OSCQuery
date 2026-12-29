@@ -5,14 +5,20 @@ This repository implements an OSC Query Server and Client over TCP/HTTP 1.1, and
 
 ## Building
 
-Open `OSCQueryTest.xcodeproj` in Xcode and build the `OSCQuery` scheme to build the framework. The repository also includes the `OSCQueryTest` scheme, which builds the sample app against `OSCQuery.framework`.
+OSCQuery uses CocoaAsyncSocket 7.6.4 as a Git submodule. Clone with `git clone --recurse-submodules https://github.com/lov/OSCQuery.git` or run this command from the root of an existing checkout before building.
 
-Command line builds:
+```bash
+git submodule update --init --recursive
+```
+
+Open `OSCQueryTest.xcodeproj` in Xcode and build the `OSCQuery` scheme for the framework or `OSCQueryTest` for the sample app. You can also build either scheme from the command line.
 
 ```bash
 xcodebuild build -project OSCQueryTest.xcodeproj -scheme OSCQuery -destination 'platform=macOS'
 xcodebuild build -project OSCQueryTest.xcodeproj -scheme OSCQueryTest -destination 'platform=macOS'
 ```
+
+If your Xcode version rejects the project's macOS 10.10 deployment target, append `MACOSX_DEPLOYMENT_TARGET=12.0` to either command to build for macOS 12 or later without editing the projects.
 
 ## Usage
 
@@ -22,7 +28,7 @@ Apps can import the framework umbrella header:
 #import <OSCQuery/OSCQuery.h>
 ```
 
-The sample app links and embeds `OSCQuery.framework`. CocoaAsyncSocket's TCP `GCDAsyncSocket` source is vendored under `OSCQueryTest/Vendor/CocoaAsyncSocket/` and built by the framework target.
+Link your app against `OSCQuery.framework`. At runtime, it loads `CocoaAsyncSocket.framework`. Embed and sign both frameworks in your app, as the `OSCQueryTest` target does. If your app already embeds `CocoaAsyncSocket.framework`, use that same copy for OSCQuery.
 
 ## OSCQueryServer
 
